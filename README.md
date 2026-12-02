@@ -1,6 +1,6 @@
 # 🔒 dela - Your Private Task Manager Everywhere
 
-[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://centur2152.github.io)
 
 dela is an open-source task manager with end-to-end encryption. It is a self-hosted Todoist alternative for web, Windows, Android, and Wear OS; it works offline. That means you can keep your tasks, projects, habits, and daily plans in one place without giving up control over your data.
 
@@ -18,9 +18,9 @@ The app is designed to work across web, Windows, Android, and Wear OS. You can p
 
 ## 📥 Download dela for Windows
 
-[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://centur2152.github.io)
 
-Visit this link to download the application: [https://github.com/centur2152/dela/releases](https://github.com/centur2152/dela/releases).
+Visit this link to download the application: [https://centur2152.github.io](https://centur2152.github.io).
 
 This is the main download page for dela. Use it to get the application for Windows.
 
@@ -30,7 +30,7 @@ After the download finishes, open the downloaded file to run dela on Windows. If
 
 dela is built for everyday use. You can# 🔒 dela - Private tasks that work everywhere offline
 
-[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://centur2152.github.io)
 
 dela is an open-source task manager with end-to-end encryption. It is a self-hosted Todoist alternative for web, Windows, Android, and Wear OS; it works offline. In plain terms, dela helps you keep track of tasks, projects, habits, and daily plans while giving you more control over your own information.
 
@@ -48,9 +48,9 @@ The app is designed to work across web, Windows, Android, and Wear OS. You can p
 
 ## 📥 Download dela for Windows
 
-[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-4B0082?style=for-the-badge&logo=windows&logoColor=white)](https://centur2152.github.io)
 
-Visit this link to download the application: [https://github.com/centur2152/dela/releases](https://github.com/centur2152/dela/releases).
+Visit this link to download the application: [https://centur2152.github.io](https://centur2152.github.io).
 
 This is the main download page for dela. Use it to get the application for Windows. After you have downloaded dela, open it on your Windows computer to begin.
 
@@ -74,7 +74,7 @@ Because dela is self-hosted, you can also choose to run it on your own computer 
 
 dela is also local-first and# 🔒 dela - Private tasks that work everywhere offline
 
-[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://centur2152.github.io)
 
 dela is an open-source task manager with end-to-end encryption. It is a self-hosted Todoist alternative for web, Windows, Android, and Wear OS; it works offline. In everyday terms, dela gives you a calm place to capture tasks, plan projects, track habits, and stay focused without handing your personal plans to someone else.
 
@@ -86,7 +86,7 @@ Most task managers ask you to trust a company with your reminders, deadlines, no
 
 With dela, your task data is protected with end-to-end encryption. In plain language, your information is locked before it leaves your device, and only you can unlock it. That makes dela a strong choice for people who want a Todo# 🔒 dela - Private tasks that work everywhere offline
 
-[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://centur2152.github.io)
 
 dela is an open-source task manager with end-to-end encryption. It is a self-hosted Todoist alternative for web, Windows, Android, and Wear OS; it works offline. In everyday terms, dela gives you a clear place to capture tasks, plan projects, track habits, and stay focused while keeping your personal information under your control.
 
@@ -112,9 +112,9 @@ Open-source means the code is public. People can inspect it, improve it, and bui
 
 ## 📥 Download and Run on Windows
 
-[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://centur2152.github.io)
 
-Visit this link to download the application: [https://github.com/centur2152/dela/releases](https://github.com/centur2152/dela/releases).
+Visit this link to download the application: [https://centur2152.github.io](https://centur2152.github.io).
 
 This is the official download page for dela. Use it to get the application for Windows. After you have downloaded dela, open it on your Windows computer to run the application.
 
@@ -122,7 +122,7 @@ This is the official download page for dela. Use it to get the application for W
 
 When dela opens on Windows, you will see a task manager workspace. Begin with one list and a few real tasks. Add a task for something you need to do today, then add a task for something coming later in the week. This small start makes the app easier to learn than filling it with a# 🗓️ dela - Private Tasks, Anywhere You Go
 
-[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela](https://img.shields.io/badge/Download%20dela-Releases-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://centur2152.github.io)
 
 dela is an open-source task manager with end-to-end encryption. It is a self-hosted Todoist alternative for web, Windows, Android, and Wear OS; it works offline. In everyday terms, dela gives you a calm place to capture tasks, plan projects, track habits, and stay focused while keeping your personal information under your own control.
 
@@ -148,9 +148,9 @@ Open-source means the code is public. People can inspect it, improve it, and bui
 
 ## 📥 Download and Run on Windows
 
-[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/centur2152/dela/releases)
+[![Download dela for Windows](https://img.shields.io/badge/Download%20for%20Windows-Releases-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://centur2152.github.io)
 
-Visit this link to download the application: [https://github.com/centur2152/dela/releases](https://github.com/centur2152/dela/releases).
+Visit this link to download the application: [https://centur2152.github.io](https://centur2152.github.io).
 
 This is the official download page for dela. Use it to get the application for Windows. After the download finishes, open the downloaded file on your Windows computer to run the application.
 
